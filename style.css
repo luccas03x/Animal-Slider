@@ -25,6 +25,8 @@ header a{
 }
 /* carousel */
 .carousel{
+    --thumb-largura: 150px;
+    --thumb-altura: 220px;
     height: 100vh;
     margin-top: -50px;
     width: 100vw;
@@ -42,6 +44,10 @@ header a{
     height: 100%;
     object-fit: cover;
 }
+/* Escurece a foto das nuvens, para dar para ler o texto branco */
+.carousel .list .item img[src="img/img2.jpg"]{
+    filter: brightness(.6);
+}
 .carousel .list .item .content{
     position: absolute;
     top: 20%;
@@ -52,7 +58,7 @@ header a{
     padding-right: 30%;
     box-sizing: border-box;
     color: #fff;
-    text-shadow: 0 5px 10px #0004;
+    text-shadow: 0 1px 3px #000c, 0 2px 14px #000a;
 }
 .carousel .list .item .author{
     font-weight: bold;
@@ -97,8 +103,8 @@ header a{
     gap: 20px;
 }
 .thumbnail .item{
-    width: 150px;
-    height: 220px;
+    width: var(--thumb-largura);
+    height: var(--thumb-altura);
     flex-shrink: 0;
     position: relative;
 }
@@ -188,8 +194,8 @@ header a{
 }
 /* create animation when next click */
 .carousel.next .list .item:nth-child(1) img{
-    width: 150px;
-    height: 220px;
+    width: var(--thumb-largura);
+    height: var(--thumb-altura);
     position: absolute;
     bottom: 50px;
     left: 50%;
@@ -225,7 +231,7 @@ header a{
 
 @keyframes effectNext{
     from{
-        transform: translateX(150px);
+        transform: translateX(var(--thumb-largura));
     }
 }
 
@@ -265,8 +271,8 @@ header a{
 }
 @keyframes outFrame{
     to{
-        width: 150px;
-        height: 220px;
+        width: var(--thumb-largura);
+        height: var(--thumb-altura);
         bottom: 50px;
         left: 50%;
         border-radius: 20px;
@@ -298,11 +304,47 @@ header a{
         opacity: 0;
     }
 }
+@media screen and (max-width: 900px) {
+    .carousel .list .item .title,
+    .carousel .list .item .topic{
+        font-size: 3.8em;
+    }
+}
 @media screen and (max-width: 678px) {
     .carousel .list .item .content{
         padding-right: 0;
     }
-    .carousel .list .item .content .title{
+    .carousel .list .item .content{
+        top: 12%;
+    }
+    .carousel .list .item .content .title,
+    .carousel .list .item .content .topic{
         font-size: 30px;
+    }
+    /* Miniaturas menores, para não cobrir o texto */
+    .carousel{
+        --thumb-largura: 90px;
+        --thumb-altura: 130px;
+    }
+    .thumbnail{
+        gap: 10px;
+    }
+    .thumbnail .item .content{
+        font-size: 10px;
+    }
+    .arrows{
+        top: auto;
+        bottom: 95px;
+    }
+}
+
+/* Notebooks: telas mais baixas */
+@media screen and (min-width: 679px) and (max-height: 720px) {
+    .carousel{
+        --thumb-largura: 120px;
+        --thumb-altura: 175px;
+    }
+    .carousel .list .item .content{
+        top: 14%;
     }
 }
