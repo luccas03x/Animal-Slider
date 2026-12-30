@@ -47,6 +47,4 @@ Dá para trocar de animal pelas setas ou só esperar, porque o slider avança so
 
 ## 🙏 Créditos
 
-Esse projeto foi feito acompanhando o vídeo [Create A Slider Crazy Effects Using HTML CSS And Javascript](https://www.youtube.com/watch?v=j7GG009J9uc), do canal **Lun Dev**, de onde veio o layout.
-
-A fonte Poppins é do [Google Fonts](https://fonts.google.com/specimen/Poppins).
+Esse projeto foi feito acompanhando o vídeo [Create A Slider Crazy Effects Using HTML CSS And Javascript](https://www.youtube.com/watch?v=j7GG009J9uc), do canal **Lun Dev**, de onde veio o layout. A fonte Poppins é do [Google Fonts](https://fonts.google.com/specimen/Poppins).
